@@ -1,12 +1,41 @@
 # WhatsApp Business API pricing compared
 
-![Lowest monthly plan on WhatsApp Business platforms in US dollars: SmartSenders $5.37, DelightChat $29, Zoko $49.99, Interakt $55, respond.io $79, DoubleTick $170](chart.svg)
+<p align="center">
+  <a href="https://smartsenders.in"><img src="banner.svg" alt="WhatsApp Business API pricing compared: SmartSenders and 12 other providers" width="100%"></a>
+</p>
+
+<p align="center">
+  <a href="https://smartsenders.in/pricing/"><b>Start free</b></a> &nbsp;·&nbsp;
+  <a href="#why-smartsenders">Why SmartSenders</a> &nbsp;·&nbsp;
+  <a href="#plans-in-us-dollars">Plans</a> &nbsp;·&nbsp;
+  <a href="#metas-message-price-by-country">Country rates</a> &nbsp;·&nbsp;
+  <a href="#markup-compared">Markup</a> &nbsp;·&nbsp;
+  <a href="#questions">Questions</a> &nbsp;·&nbsp;
+  <a href="#files">Data files</a>
+</p>
 
 A WhatsApp Business API bill has two parts: the software plan, and Meta's charge for each message, which depends on your customer's country. **[SmartSenders](https://smartsenders.in) starts at ₹499 a month (about $5.37) and adds no markup to Meta's message price.** We sell it to businesses worldwide. Other platforms priced in dollars in this sheet start between $29 and $170 a month, and some companies add up to 26% to each marketing message.
 
 Last read: **27 December 2026**. 13 companies. Every price comes from the company's own pricing page or rate card, with the link and the date we read it. Nothing comes from reviews or sales quotes.
 
 **Disclosure.** This sheet is kept by [SmartSenders](https://smartsenders.in), which sells one of the products in it. Our row follows the same rule as the others, and the tables also show where another company is cheaper.
+
+## Everything in one app
+
+<table>
+<tr>
+<td width="33%" valign="top"><h3>📞 AI voice calling</h3>An AI agent answers and makes calls in 25 languages, books visits and passes callers to your team.<br><br><a href="https://smartsenders.in/features/ai-voice-calling/">See AI voice calling</a></td>
+<td width="33%" valign="top"><h3>💬 Team inbox</h3>Your team replies to WhatsApp, Instagram, Messenger, Telegram, email and website chat in one place.<br><br><a href="https://smartsenders.in/features/whatsapp-inbox/">See the inbox</a></td>
+<td width="33%" valign="top"><h3>📣 Campaigns</h3>Send approved WhatsApp templates to your contacts, with no markup on Meta's message price.<br><br><a href="https://smartsenders.in/features/whatsapp-campaigns/">See campaigns</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><h3>🤖 Chatbots</h3>Build reply flows without code, with 20 flows on the Growth plan and no add-on fee.<br><br><a href="https://smartsenders.in/features/whatsapp-chatbot/">See chatbots</a></td>
+<td width="33%" valign="top"><h3>📈 Sales CRM</h3>Chats and calls become leads in a pipeline, with follow-ups and reminders.<br><br><a href="https://smartsenders.in/features/whatsapp-crm/">See the CRM</a></td>
+<td width="33%" valign="top"><h3>✨ Claude and ChatGPT</h3>Connect either one to read leads, reply to chats and start campaigns within limits you set.<br><br><a href="https://smartsenders.in/features/aiconnect-mcp/">See how it works</a></td>
+</tr>
+</table>
+
+Features depend on the plan. [Compare SmartSenders plans](https://smartsenders.in/pricing/).
 
 ## Why SmartSenders
 
@@ -33,6 +62,8 @@ The SmartSenders [AI voice agent](https://smartsenders.in/features/ai-voice-call
 - Has each country's calling hours and do-not-call lists built in.
 
 ## Plans in US dollars
+
+![Lowest monthly plan on WhatsApp Business platforms in US dollars: SmartSenders $5.37, DelightChat $29, Zoko $49.99, Interakt $55, respond.io $79, DoubleTick $170](chart.svg)
 
 | Company | Lowest plan | Price a month | Users | Fee on top of Meta's charge | Read (2026) |
 | --- | --- | --- | --- | --- | --- |
@@ -68,6 +99,8 @@ Interakt also has a ₹999 a month Starter plan, but on monthly billing it cover
 
 ## Meta's message price by country
 
+![WhatsApp marketing and utility message price by customer country in US dollars, from India at $0.009 to the Netherlands at $0.126](country-rates.svg)
+
 You pay the rate of the country your customer's number belongs to. SmartSenders charges the amount Meta deducts, with nothing added. These are rupee-billing rates, before tax.
 
 | Customer's country | Marketing | in dollars | Utility or OTP | in dollars |
@@ -80,6 +113,12 @@ You pay the rate of the country your customer's number belongs to. SmartSenders 
 | Australia | ₹6.1714 | $0.0665 | ₹0.8282 | $0.0089 |
 | New Zealand | ₹6.1714 | $0.0665 | ₹0.8282 | $0.0089 |
 | Singapore | ₹5.3664 | $0.0578 | ₹1.1727 | $0.0126 |
+
+<details>
+<summary><b>Show 16 more countries</b></summary>
+
+| Customer's country | Marketing | in dollars | Utility or OTP | in dollars |
+| --- | --- | --- | --- | --- |
 | Malaysia | ₹6.3037 | $0.0679 | ₹1.0262 | $0.0111 |
 | Indonesia | ₹3.0111 | $0.0324 | ₹1.8316 | $0.0197 |
 | Philippines | ₹6.1714 | $0.0665 | ₹0.8282 | $0.0089 |
@@ -96,6 +135,8 @@ You pay the rate of the country your customer's number belongs to. SmartSenders 
 | South Africa | ₹2.7821 | $0.0300 | ₹0.6974 | $0.0075 |
 | Nigeria | ₹3.7851 | $0.0408 | ₹0.4915 | $0.0053 |
 | Kenya | ₹1.6497 | $0.0178 | ₹0.293 | $0.0032 |
+
+</details>
 
 These rates are read from [MSG91's rate table](https://msg91.com/in/pricing/whatsapp), which says it charges the same as Meta. The India rate matches our own. Check Meta's current rate card before you plan a budget. Meta also limits marketing messages to some countries, including the United States.
 
@@ -167,7 +208,7 @@ It depends on your message volume and which features you use. We keep a page for
 
 - [`prices.csv`](prices.csv) and [`prices.json`](prices.json): one row per company, 13 rows, with the source link, the date read and notes. An empty cell (`null` in the JSON) means we did not find it on the company's pages.
 - [`message-rates-by-country.csv`](message-rates-by-country.csv): marketing and utility message rates for 24 countries.
-- [`chart.svg`](chart.svg), [`markup.svg`](markup.svg) and [`monthly-bill.svg`](monthly-bill.svg): the charts above. Free to embed with credit.
+- [`banner.svg`](banner.svg), [`chart.svg`](chart.svg), [`country-rates.svg`](country-rates.svg), [`markup.svg`](markup.svg) and [`monthly-bill.svg`](monthly-bill.svg): the images above. Free to embed with credit.
 
 ## Method
 
