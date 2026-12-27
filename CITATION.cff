@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+type: dataset
+title: "WhatsApp Business API pricing in India"
+abstract: "Plan prices, per-message rates and markup of WhatsApp Business API providers in India, copied from each company's own pricing page, with the URL and the date read."
+authors:
+  - name: "SmartSenders"
+    website: "https://smartsenders.in"
+repository-code: "https://github.com/malkitsinghkhalsa/whatsapp-api-pricing-india"
+url: "https://smartsenders.in/pricing/"
+license: CC-BY-4.0
+date-released: "2026-12-27"
+keywords:
+  - whatsapp business api
+  - whatsapp api pricing
+  - pricing
+  - india
+  - open data
