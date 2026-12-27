@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" role="img" aria-label="Markup on WhatsApp marketing messages by provider" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif">
+<style>.n{font-size:17px;fill:#111;text-anchor:end}.p{font-size:12px;fill:#666;text-anchor:end}.v{font-size:16px;fill:#333}.f{font-size:12px;fill:#666}.m{font-weight:700}.g{fill:#0A5A30}</style>
+<rect width="960" height="500" fill="#fcfcfa"/>
+<text x="28" y="40" font-size="23" font-weight="700" fill="#111">What each provider adds to Meta’s price for a WhatsApp marketing message</text>
+<text x="28" y="65" font-size="14" fill="#555">Messages to Indian numbers, before tax. Meta’s rate is ₹0.8631. Read from each company’s own pages on 27 December 2026</text>
+<text class="n m" x="172" y="102">SmartSenders</text>
+<text class="p" x="172" y="118">from ₹499 a month</text>
+<rect x="180" y="88" width="3" height="32" fill="#128C4A"/>
+<text class="v m g" x="193" y="110">No markup (₹0.8631 a message)</text>
+<text class="n" x="172" y="146">MSG91</text>
+<text class="p" x="172" y="162">from ₹500 a month</text>
+<rect x="180" y="132" width="3" height="32" fill="#8b949c"/>
+<text class="v" x="193" y="154">No markup (₹0.8631 a message)</text>
+<text class="n" x="172" y="190">Fast2SMS</text>
+<text class="p" x="172" y="206">from ₹0 a month</text>
+<rect x="180" y="176" width="202" height="32" fill="#8b949c"/>
+<text class="v" x="392" y="198">+10.1% (₹0.95 a message)</text>
+<text class="n" x="172" y="234">Interakt</text>
+<text class="p" x="172" y="250">from ₹2,799 a month</text>
+<rect x="180" y="220" width="220" height="32" fill="#8b949c"/>
+<text class="v" x="410" y="242">+11% (₹0.958 a message)</text>
+<text class="n" x="172" y="278">DoubleTick</text>
+<text class="p" x="172" y="294">from ₹4,500 a month</text>
+<rect x="180" y="264" width="294" height="32" fill="#8b949c"/>
+<text class="v" x="484" y="286">+14.7% (₹0.99 a message)</text>
+<text class="n" x="172" y="322">Gallabox</text>
+<text class="p" x="172" y="338">from ₹2,999 a month</text>
+<rect x="180" y="308" width="300" height="32" fill="#8b949c"/>
+<text class="v" x="490" y="330">+15% (₹0.9926 a message)</text>
+<text class="n" x="172" y="366">Wati</text>
+<text class="p" x="172" y="382">from ₹2,999 a month</text>
+<rect x="180" y="352" width="400" height="32" fill="#8b949c"/>
+<text class="v" x="590" y="374">+20% (₹1.0357 a message)</text>
+<text class="n" x="172" y="410">AiSensy</text>
+<text class="p" x="172" y="426">from ₹1,500 a month</text>
+<rect x="180" y="396" width="526" height="32" fill="#8b949c"/>
+<text class="v" x="716" y="418">+26.3% (₹1.09 a message)</text>
+<text class="f" x="28" y="464">Rate on each company’s lowest WhatsApp plan with monthly billing; Gallabox bills quarterly.</text>
+<text class="f" x="28" y="484">Chart by SmartSenders (smartsenders.in), one of the companies shown. CC BY 4.0.</text>
+</svg>

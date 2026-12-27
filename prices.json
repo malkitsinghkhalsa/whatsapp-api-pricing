@@ -2,7 +2,7 @@
  {
   "id": "smartsenders",
   "company": "SmartSenders (AiConnect)",
-  "region": "India",
+  "region": "Global",
   "currency": "INR",
   "lowest_paid_whatsapp_plan": "Starter",
   "monthly_price": 499,
@@ -25,7 +25,7 @@
   "source_url": "https://smartsenders.in/pricing/",
   "other_source_urls": "https://smartsenders.in/free-tools/whatsapp-api-cost-calculator/",
   "checked_on": "2026-12-27",
-  "note": "We keep this sheet. Growth has a 50,000 messages a month limit, Starter 5,000. Chatbot flow builder and sales CRM are inside Growth. AI replies need Scale (₹1,999) and your own AI key."
+  "note": "We keep this sheet. Growth has a 50,000 messages a month limit, Starter 5,000. Chatbot flow builder and sales CRM are inside Growth. AI replies (your own AI key) and AI voice calling (call minutes extra) need Scale at ₹1,999. Sold worldwide, billed in rupees."
  },
  {
   "id": "msg91",
